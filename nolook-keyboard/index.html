@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+    <meta name="theme-color" content="#111318">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="NoLook Kana">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="NoLook Kana">
+    <title>NoLook Kana Keyboard</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="apple-touch-icon" href="./icon-192.svg">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app" aria-label="ノールックかなキーボード">
+      <section class="output-panel" aria-label="入力欄">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">NoLook Kana</p>
+            <h1>親指で探れる<br>スマホキーボード</h1>
+          </div>
+          <div class="switches" role="group" aria-label="入力モード">
+            <button class="mode is-active" data-mode="kana" type="button">かな</button>
+            <button class="mode" data-mode="latin" type="button">英字</button>
+          </div>
+        </div>
+        <textarea id="textOut" aria-label="入力テキスト" placeholder="左の子音 + 右の母音を同時押し。例: K + A = か"></textarea>
+        <div class="status-row">
+          <span id="status">準備OK</span>
+          <div class="actions">
+            <button id="shareBtn" type="button" title="共有">Share</button>
+            <button id="copyBtn" type="button" title="コピー">Copy</button>
+            <button id="clearBtn" type="button" title="消去">Clear</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="keyboard" aria-label="タッチキーボード">
+        <div class="hand left-hand" aria-label="子音パッド">
+          <button class="key consonant" data-kind="consonant" data-value="" type="button"><strong>Ø</strong><span>母音だけ</span></button>
+          <button class="key consonant" data-kind="consonant" data-value="k" type="button"><strong>K</strong><span>か行</span></button>
+          <button class="key consonant" data-kind="consonant" data-value="s" type="button"><strong>S</strong><span>さ行</span></button>
+          <button class="key consonant" data-kind="consonant" data-value="t" type="button"><strong>T</strong><span>た行</span></button>
+          <button class="key consonant" data-kind="consonant" data-value="n" type="button"><strong>N</strong><span>な行</span></button>
+          <button class="key consonant" data-kind="consonant" data-value="h" type="button"><strong>H</strong><span>は行</span></button>
+          <button class="key consonant" data-kind="consonant" data-value="m" type="button"><strong>M</strong><span>ま行</span></button>
+          <button class="key consonant" data-kind="consonant" data-value="y" type="button"><strong>Y</strong><span>や行</span></button>
+          <button class="key consonant" data-kind="consonant" data-value="r" type="button"><strong>R</strong><span>ら行</span></button>
+        </div>
+
+        <div class="spine" aria-label="修飾キー">
+          <button class="key command" data-kind="command" data-value="dakuten" type="button"><strong>゛</strong><span>濁点</span></button>
+          <button class="key command" data-kind="command" data-value="small" type="button"><strong>小</strong><span>小文字</span></button>
+          <button class="key command tall" data-kind="command" data-value="backspace" type="button"><strong>⌫</strong><span>長押し連続</span></button>
+          <button class="key command" data-kind="command" data-value="space" type="button"><strong>空</strong><span>スペース</span></button>
+        </div>
+
+        <div class="hand right-hand" aria-label="母音パッド">
+          <button class="key vowel" data-kind="vowel" data-value="a" type="button"><strong>A</strong><span>あ</span></button>
+          <button class="key vowel" data-kind="vowel" data-value="i" type="button"><strong>I</strong><span>い</span></button>
+          <button class="key vowel" data-kind="vowel" data-value="u" type="button"><strong>U</strong><span>う</span></button>
+          <button class="key vowel" data-kind="vowel" data-value="e" type="button"><strong>E</strong><span>え</span></button>
+          <button class="key vowel" data-kind="vowel" data-value="o" type="button"><strong>O</strong><span>お</span></button>
+          <button class="key vowel" data-kind="vowel" data-value="nn" type="button"><strong>ん</strong><span>N</span></button>
+        </div>
+      </section>
+
+      <section class="cheatsheet" aria-label="操作メモ">
+        <div><strong>同時押し</strong><span>子音 + 母音 = かな</span></div>
+        <div><strong>スワイプ左</strong><span>削除</span></div>
+        <div><strong>スワイプ右</strong><span>空白</span></div>
+        <div><strong>自動保存</strong><span>閉じても復元</span></div>
+      </section>
+      <aside id="installTip" class="install-tip" hidden>
+        <span>ホーム画面に追加すると全画面で使えます</span>
+        <button id="installClose" type="button">OK</button>
+      </aside>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#111318"/>
+  <rect x="48" y="58" width="416" height="396" rx="64" fill="#1d2229" stroke="#5dc98d" stroke-width="16"/>
+  <circle cx="150" cy="176" r="54" fill="#263240"/>
+  <circle cx="362" cy="176" r="54" fill="#273b32"/>
+  <circle cx="150" cy="336" r="54" fill="#263240"/>
+  <circle cx="362" cy="336" r="54" fill="#273b32"/>
+  <path d="M218 128h76v256h-76z" fill="#3b3130"/>
+  <text x="256" y="304" text-anchor="middle" font-family="system-ui, sans-serif" font-size="144" font-weight="800" fill="#f4f1e8">か</text>
+</svg>
